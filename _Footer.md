@@ -1,0 +1,1 @@
+<sub>Fan-made mod, MIT. Not affiliated with or endorsed by Massive Monster or Devolver Digital; no game files are distributed. [Download](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe) · [Issues](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/issues)</sub>
