@@ -8,10 +8,6 @@
   <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe"><img alt="Download now: Windows installer, free" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/download.png" width="700"></a>
 </p>
 
-<p align="center">
-  <b><a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe">⬇ Download CotlCoopInstaller.exe</a></b>
-</p>
-
 > [!WARNING]
 > **Windows will warn you before it starts the installer. That's normal.**
 > The installer has no digital signature (a paid certificate a free fan project doesn't have), so
