@@ -1,105 +1,113 @@
-# Unsigned installer
+<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
 
-`CotlCoopInstaller.exe` has no digital signature. This page says what that means, how to check that
-your download is genuine, and how to install the mod without the exe at all.
+# Is it safe?
 
-## What you will see
+**Short answer: yes.** Windows warns you only because the installer has no digital signature, not
+because anything is wrong with it.
 
-When you start the installer, Windows SmartScreen may show:
+## What you'll see
 
-> **Windows protected your PC**
-> Microsoft Defender SmartScreen prevented an unrecognized app from starting.
-> Publisher: Unknown publisher
+A blue window: **"Windows protected your PC"** and **"Unknown publisher"**.
 
-Click **More info**, then **Run anyway**. Your browser may also say the file "isn't commonly
-downloaded"; choose **Keep**.
+👉 Click **More info**, then **Run anyway**.
 
-## Why there is no signature
+## Why Windows warns
 
-A signature tells Windows *who* published a file. Getting one means buying a code signing
-certificate from a certificate authority, every year, and proving who you are. This is a free fan
-project, so the installer is not signed. SmartScreen warns about every new unsigned file until enough
-people have run it, whatever is inside.
+A digital signature is like a stamp that says *who* made a program. To get one, you pay a company
+every year. This is a free fan project, so the installer has no stamp. Windows warns about **every**
+new program without a stamp, whatever is inside.
 
-**The warning does not mean Windows found anything bad.** It only means it does not know the publisher.
+**The warning doesn't mean Windows found a virus.** It only means Windows doesn't know who made the file.
 
-## Why it is safe to run
+## Why you can trust it
 
-- **Open source.** All of the mod's code, the installer's included, is public under the MIT license:
-  [github.com/XDinka/cult_of_the_lamb_co-op_anything](https://github.com/XDinka/cult_of_the_lamb_co-op_anything)
-  (the installer is in [`installer/`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/tree/main/installer)).
-- **What it does.** It finds Cult of the Lamb in your Steam library, backs up the files it replaces,
-  and copies in [BepInEx 5.4.23.5](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5),
-  [COTL API 0.3.4](https://github.com/xhayper/COTL_API/releases/tag/v0.3.4) and the mod.
-  **Remove mod** puts the backups back. It writes nothing outside the game folder (it only reads where Steam keeps its libraries).
-- **Only from the official page.** Download it from the
-  [Releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest) and
-  nowhere else. A copy from a forum, a Discord re-upload or a mirror can be anything.
+- 📖 **Open source.** All of the mod's code, the installer's too, is public. Anyone can read it:
+  [the repository](https://github.com/XDinka/cult_of_the_lamb_co-op_anything).
+- 📁 **It only touches the game folder.** It puts the mod into the game's folder and keeps a copy of
+  every file it replaces. **Remove mod** puts everything back. Nothing else on your PC changes.
+- 🏠 **One official place.** Download it only from the
+  [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
+  A copy someone re-uploaded to a forum or Discord could be anything.
 
-## Check that your file is the published one
+<details>
+<summary><b>🔍 Check the file yourself (2 minutes)</b></summary>
 
-GitHub shows a **sha256** checksum next to every file on the release page. Compute the checksum of
-your download and compare:
+The releases page shows a code called **sha256** next to each file — the file's fingerprint. If your
+file's fingerprint matches, it's exactly the published file.
 
-1. Open PowerShell (Start → type `PowerShell`).
-2. Run (change the path if you saved the file elsewhere):
+1. Press **Start**, type `PowerShell` and open it.
+2. Paste this and press **Enter**:
    ```powershell
-   Get-FileHash "$env:USERPROFILE\Downloads\CotlCoopInstaller.exe" -Algorithm SHA256
+   Get-FileHash "$env:USERPROFILE\Downloads\CotlCoopInstaller.exe"
    ```
-3. The `Hash` it prints must be the same as the sha256 shown for `CotlCoopInstaller.exe` on the
-   [release page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
-   If it differs, delete the file and download it again from that page.
+3. Compare the long code after `Hash` with the sha256 next to `CotlCoopInstaller.exe` on the
+   [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
+   Same code: all good. Different: delete the file and download it again from that page.
 
-You can also paste the checksum into [VirusTotal](https://www.virustotal.com/gui/home/search) to see
-what dozens of antivirus engines say about it.
+You can also search that code on [VirusTotal](https://www.virustotal.com/gui/home/search), which shows
+what dozens of antivirus programs say about the file.
 
-## Install without the exe
+</details>
 
-Prefer not to run an unsigned exe? Use the release zip instead:
+<details>
+<summary><b>📦 Don't want to run an exe at all?</b></summary>
 
-1. Download `cotl-coop-anything-<version>.zip` from the
-   [release page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
-2. Extract it and run `install.cmd` (it is a plain text script: open it in Notepad first to see what it does).
-3. `uninstall.cmd` removes the mod.
+Download the `.zip` from the [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
+unpack it and run `install.cmd`. It's a plain text file: open it in Notepad first to see what it does.
+`uninstall.cmd` removes the mod.
 
-Or build everything from source yourself: see [For developers](For-developers).
+</details>
 
----
+<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
+
+<p align="center"><img alt="По-русски" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-russian.png" width="760"></p>
 
 ## По-русски
 
-У `CotlCoopInstaller.exe` нет цифровой подписи. Ниже: что это значит, как проверить файл и как
-поставить мод вообще без exe.
+**Коротко: да, это безопасно.** Windows предупреждает только потому, что у установщика нет цифровой
+подписи, а не потому, что с ним что-то не так.
 
-**Что вы увидите.** Windows SmartScreen может показать «Система Windows защитила ваш компьютер» и
-«Издатель: неизвестный издатель». Нажмите **Подробнее**, затем **Выполнить в любом случае**. Браузер
-может написать, что файл «скачивают редко», выберите **Сохранить**.
+**Что вы увидите:** синее окно **«Система Windows защитила ваш компьютер»** и **«Неизвестный издатель»**.
+👉 Нажмите **Подробнее**, затем **Выполнить в любом случае**.
 
-**Почему нет подписи.** Подпись сообщает Windows, *кто* выпустил файл. Для неё нужно каждый год
-покупать сертификат у удостоверяющего центра и подтверждать личность. Это бесплатный фанатский проект,
-поэтому установщик не подписан. SmartScreen предупреждает о любом новом неподписанном файле, пока его
-не запустит достаточно людей, независимо от содержимого. **Предупреждение не значит, что Windows
-нашла что-то плохое**, она просто не знает издателя.
+**Почему Windows предупреждает.** Цифровая подпись — это как печать, которая говорит, *кто* сделал
+программу. За неё каждый год платят специальной компании. Это бесплатный фанатский проект, поэтому
+печати нет. Windows предупреждает о **любой** новой программе без печати, что бы в ней ни было.
+**Предупреждение не значит, что Windows нашла вирус.** Она просто не знает, кто сделал файл.
 
-**Почему это безопасно.**
-- Весь код мода, включая установщик, открыт под лицензией MIT:
-  [репозиторий](https://github.com/XDinka/cult_of_the_lamb_co-op_anything), установщик в папке
-  [`installer/`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/tree/main/installer).
-- Установщик находит Cult of the Lamb в библиотеке Steam, сохраняет копии заменяемых файлов и кладёт
-  BepInEx 5.4.23.5, COTL API 0.3.4 и сам мод. Кнопка **«Удалить мод»** возвращает копии на место.
-  За пределами папки игры он ничего не записывает (только читает, где Steam хранит библиотеки).
-- Скачивайте только со [страницы релизов](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
-  Копия с форума, из Discord или с зеркала может оказаться чем угодно.
+**Почему можно доверять:**
+- 📖 **Открытый код.** Весь код мода, включая установщик, открыт, его может прочитать любой:
+  [репозиторий](https://github.com/XDinka/cult_of_the_lamb_co-op_anything).
+- 📁 **Трогает только папку игры.** Кладёт мод в папку игры и сохраняет копию каждого заменённого
+  файла. **«Удалить мод»** возвращает всё как было. Больше на компьютере ничего не меняется.
+- 🏠 **Одно официальное место.** Скачивайте только со [страницы релизов](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
+  Копия, перезалитая на форум или в Discord, может оказаться чем угодно.
 
-**Как проверить файл.** На странице релиза рядом с каждым файлом GitHub показывает контрольную сумму
-**sha256**. Посчитайте её у скачанного файла в PowerShell:
-```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\CotlCoopInstaller.exe" -Algorithm SHA256
-```
-Строка `Hash` должна совпасть с sha256 у `CotlCoopInstaller.exe` на странице релиза. Если не совпадает,
-удалите файл и скачайте заново с этой страницы. Сумму можно также вставить в
-[VirusTotal](https://www.virustotal.com/gui/home/search) и посмотреть, что скажут десятки антивирусов.
+<details>
+<summary><b>🔍 Проверить файл самому (2 минуты)</b></summary>
 
-**Без exe.** Скачайте `cotl-coop-anything-<версия>.zip` со страницы релиза, распакуйте и запустите
-`install.cmd`. Это обычный текстовый скрипт, его можно сначала открыть в Блокноте. `uninstall.cmd`
-удаляет мод. Или соберите всё сами из исходников: [For developers](For-developers).
+На странице релиза рядом с каждым файлом написан код **sha256** — отпечаток файла. Если отпечаток
+вашего файла совпадает, это ровно тот файл, что опубликован.
+
+1. Нажмите **Пуск**, введите `PowerShell` и откройте его.
+2. Вставьте эту строку и нажмите **Enter**:
+   ```powershell
+   Get-FileHash "$env:USERPROFILE\Downloads\CotlCoopInstaller.exe"
+   ```
+3. Сравните длинный код после `Hash` с sha256 у `CotlCoopInstaller.exe` на
+   [странице релиза](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
+   Совпадает — всё хорошо. Не совпадает — удалите файл и скачайте заново с этой страницы.
+
+Этот код можно также поискать на [VirusTotal](https://www.virustotal.com/gui/home/search): там видно,
+что о файле думают десятки антивирусов.
+
+</details>
+
+<details>
+<summary><b>📦 Не хотите запускать exe?</b></summary>
+
+Скачайте `.zip` со [страницы релиза](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
+распакуйте и запустите `install.cmd`. Это обычный текстовый файл: сначала можно открыть его в Блокноте
+и посмотреть, что он делает. `uninstall.cmd` удаляет мод.
+
+</details>

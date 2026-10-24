@@ -1,74 +1,89 @@
-# Installation
+<p align="center"><img alt="What you need" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-needs.png" width="760"></p>
 
-**Both players** install the mod, and both need **the same mod version**.
+# Installing the mod
 
-## What you need
+**Both players install it.** It takes about a minute.
 
-- Cult of the Lamb on **Steam**, version **1.5.26** (Steam build 25223484), for both players.
-- Windows 10 or 11.
-- **The host** needs a save. The friend doesn't: they play on the host's save, and their own saves are
-  left as they are.
+<p align="center">
+  <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe"><img alt="Download now: Windows installer, free" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/download.png" width="560"></a>
+</p>
 
-## With the installer (recommended)
+## Step by step
 
-1. Download [`CotlCoopInstaller.exe`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe).
-2. **Close the game.**
-3. Run the installer. Windows will warn that it is unsigned: **More info → Run anyway**
-   ([why](Unsigned-installer)).
-4. It finds the game in your Steam library. Press **Install**.
-
-It backs up every file it replaces. To remove the mod, run it again and press **Remove mod**.
+1. **Download** [`CotlCoopInstaller.exe`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe).
+   Your browser may ask whether to keep it: choose **Keep**.
+2. **Close Cult of the Lamb** if it is running.
+3. **Open the downloaded file.** Windows shows a blue window *"Windows protected your PC"*:
+   click **More info**, then **Run anyway**. ([Why?](Unsigned-installer))
+4. The installer finds the game in Steam by itself. Press **Install**.
+5. Done! Start the game from Steam as usual.
 
 <p align="center"><img alt="The installer" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/installer.png" width="560"></p>
 
-Game not found (installed outside Steam's usual folders)? Pick the folder with `Cult Of The Lamb.exe`
-in the installer. It also runs from the command line:
-`CotlCoopInstaller.exe --quiet --dir "D:\SteamLibrary\steamapps\common\Cult of the Lamb"`.
+> [!TIP]
+> **The installer can't find the game?** Press **Browse…** and pick the folder where the game is.
+> To find it: in Steam, right-click Cult of the Lamb → **Manage → Browse local files**.
 
-## With the zip
+## Removing the mod
 
-1. Download `cotl-coop-anything-<version>.zip` from the [release page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
-2. Extract it anywhere, close the game and run `install.cmd`.
-3. `uninstall.cmd` removes the mod and puts the original files back.
+Open the installer again and press **Remove mod**. Everything goes back to how it was before.
 
-The zip already contains BepInEx 5.4.23.5 and COTL API 0.3.4. Don't add other versions of them.
+## A new version is out
 
-## Updating
+Download the new installer, open it and press **Update**. **Both players** must have the same version,
+or you won't be able to play together.
 
-Download the new installer and press **Install** again. Both players must update: different
-versions can't play together.
+> [!IMPORTANT]
+> **The game updated and something broke?** The mod is made for a specific game version. After a big
+> game update, remove the mod and wait for a new mod version on the
+> [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases).
 
-## After a game update
+<details>
+<summary><b>Install without the exe (for the careful)</b></summary>
 
-When Steam updates Cult of the Lamb, the mod may stop working until a new mod version is out. If the
-game crashes or the co-op menu is gone, **Remove mod** and check the
-[releases](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases) for a new version.
+1. On the [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
+   download `cotl-coop-anything-<version>.zip`.
+2. Unpack it, close the game and run `install.cmd`.
+3. `uninstall.cmd` removes the mod.
 
----
+</details>
+
+<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
+
+<p align="center"><img alt="По-русски" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-russian.png" width="760"></p>
 
 ## По-русски
 
-Мод ставят **оба игрока**, и **версия мода должна быть одинаковой**.
+**Мод ставят оба игрока.** Это занимает около минуты.
 
-**Что нужно:** Cult of the Lamb в **Steam** версии **1.5.26** у обоих игроков, Windows 10 или 11.
-Сохранение нужно только **хосту**: друг играет на сохранении хоста, его собственные сохранения не трогаются.
+**По шагам:**
+1. **Скачайте** [`CotlCoopInstaller.exe`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe).
+   Если браузер спросит, оставить ли файл, выберите **«Сохранить»**.
+2. **Закройте Cult of the Lamb**, если игра запущена.
+3. **Откройте скачанный файл.** Windows покажет синее окно «Система Windows защитила ваш компьютер»:
+   нажмите **Подробнее**, затем **Выполнить в любом случае**. ([Почему?](Unsigned-installer#по-русски))
+4. Установщик сам найдёт игру в Steam. Нажмите **«Установить»**.
+5. Готово! Запускайте игру из Steam как обычно.
 
-**Установщик (рекомендуется):**
-1. Скачайте [`CotlCoopInstaller.exe`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe).
-2. **Закройте игру.**
-3. Запустите установщик. Windows предупредит, что у него нет подписи: **Подробнее → Выполнить в
-   любом случае** ([почему](Unsigned-installer#по-русски)).
-4. Установщик сам найдёт игру в библиотеке Steam. Нажмите **«Установить»**.
+> [!TIP]
+> **Установщик не нашёл игру?** Нажмите **«Обзор…»** и выберите папку игры. Чтобы её найти: в Steam
+> правый клик по Cult of the Lamb → **Управление → Просмотреть локальные файлы**.
 
-Заменяемые файлы сохраняются в резервную копию. Чтобы удалить мод, запустите установщик ещё раз и
-нажмите **«Удалить мод»**. Если игра стоит не в обычной папке Steam, укажите папку с
-`Cult Of The Lamb.exe` вручную.
+**Удалить мод:** снова откройте установщик и нажмите **«Удалить мод»**. Всё вернётся как было.
 
-**Архив:** скачайте `cotl-coop-anything-<версия>.zip` со [страницы релиза](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
-распакуйте, закройте игру и запустите `install.cmd`. Удаление: `uninstall.cmd`. BepInEx и COTL API
-уже лежат в архиве, другие их версии не добавляйте.
+**Вышла новая версия:** скачайте новый установщик, откройте его и нажмите **«Обновить»**. Версия должна быть
+**одинаковой у обоих**, иначе вместе играть не получится.
 
-**Обновление:** скачайте новый установщик и снова нажмите «Установить». Обновляться должны оба.
+> [!IMPORTANT]
+> **Игра обновилась и что-то сломалось?** Мод сделан под определённую версию игры. После большого
+> обновления удалите мод и дождитесь новой версии на [странице релизов](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases).
 
-**Если обновилась игра:** мод может перестать работать до выхода новой версии. Если игра падает или
-пропал пункт онлайн-игры, удалите мод и проверьте [релизы](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases).
+<details>
+<summary><b>Установка без exe (для осторожных)</b></summary>
+
+1. На [странице релиза](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest)
+   скачайте `cotl-coop-anything-<версия>.zip`.
+2. Распакуйте, закройте игру и запустите `install.cmd`.
+3. `uninstall.cmd` удаляет мод.
+
+</details>

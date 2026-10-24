@@ -1,77 +1,154 @@
-# Troubleshooting
+<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
 
-## Windows blocks the installer
+# Something's wrong?
 
-It is unsigned: **More info → Run anyway**. See [Unsigned installer](Unsigned-installer).
+Find your problem below. Click it to see what to do.
 
-## The antivirus deletes a file
+<details>
+<summary><b>🛡 Windows won't let me start the installer</b></summary>
 
-Mod loaders put a `winhttp.dll` next to the game so that the game loads BepInEx; some antivirus
-programs flag that pattern. Check the file against the release page (see
-[Unsigned installer](Unsigned-installer#check-that-your-file-is-the-published-one)), then allow the game
-folder in your antivirus and install again.
+That's the warning about the missing signature. Click **More info**, then **Run anyway**.
+[Is it safe?](Unsigned-installer)
 
-## There is no "Open Online" in the pause menu
+</details>
 
-- Is the mod installed? `BepInEx` must be in the game folder, and `BepInEx\LogOutput.log` must mention
-  `Cult of the Lamb Multiplayer Mod`.
-- Online play opens only **after the prologue**.
-- Did Steam update the game? The mod is made for **1.5.26**. See [Installation → After a game update](Installation#after-a-game-update).
+<details>
+<summary><b>🦠 My antivirus deleted or blocked a file</b></summary>
 
-## The friend can't join
+Mods for Unity games put a small file called `winhttp.dll` next to the game so the game can load
+mods. Some antivirus programs don't like that. Make sure you downloaded the mod from the
+[official releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
+add the game's folder to your antivirus exceptions, and install again.
 
-- **Same mod version** on both PCs.
-- The **Steam overlay** must be on (Steam → Settings → In Game), invites go through it.
-- The friend accepts the invite **from the main menu**.
-- VPNs and NAT don't matter: the connection goes through Steam's relays, no ports to open.
+</details>
 
-## In the dungeon we are in different runs
+<details>
+<summary><b>❓ There's no "Open Online" in the pause menu</b></summary>
 
-The **host enters first**, then the friend goes through **the same door within 10 minutes**. Leave
-the dungeon and try again in that order.
+- Did you finish the **prologue**? Online play opens after it.
+- Did the install work? Open the installer again: it should say *"The mod is installed"*.
+- Did Steam just update the game? The mod may need a new version. Check the
+  [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases).
 
-## Lag
+</details>
 
-The icon top right shows what is wrong: bars = ping, packets = loss, cable = no answer. Wi-Fi and
-busy downloads make it worse; a cable helps most.
+<details>
+<summary><b>🚪 My friend can't join</b></summary>
 
-## Reporting a bug
+- You both need **the same mod version**. Open the installer on both PCs and press **Update** if needed.
+- The **Steam overlay** must be on: Steam → **Settings → In Game → Enable the Steam Overlay**.
+- The friend accepts the invite while in the game's **main menu**.
+- No need to open ports or turn off a VPN: the connection goes through Steam.
 
-[Open an issue](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/issues/new) with:
-- the mod version, and who saw it (host or friend);
-- what you did and what happened;
-- `BepInEx\LogOutput.log` from the game folder of **both** players (attach the files);
-- a screenshot, if you can.
+</details>
 
----
+<details>
+<summary><b>🗡 In the dungeon we ended up in different places</b></summary>
+
+The **host must go through the dungeon door first**, then the friend through **the same door** within
+10 minutes. Go back to the cult and try again in that order.
+
+</details>
+
+<details>
+<summary><b>🐌 It lags</b></summary>
+
+Look at the icon in the top right corner ([what it means](How-to-play#-the-connection-icon)).
+Close big downloads and streams, and connect with a cable instead of Wi-Fi if you can.
+
+</details>
+
+<details>
+<summary><b>↩ I want to remove the mod</b></summary>
+
+Open the installer and press **Remove mod**. Everything goes back to how it was.
+
+</details>
+
+## 🐞 Reporting a bug
+
+[Create an issue](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/issues/new) (you need a
+free GitHub account) and write:
+1. Which mod version, and who had the problem: the host or the friend.
+2. What you did, and what happened.
+3. Attach the file `LogOutput.log` from **both** players. It's in the game's folder, inside `BepInEx`.
+   (To find the game's folder: in Steam, right-click Cult of the Lamb → **Manage → Browse local files**.)
+4. A screenshot, if you have one.
+
+<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
+
+<p align="center"><img alt="По-русски" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-russian.png" width="760"></p>
 
 ## По-русски
 
-**Windows блокирует установщик.** У него нет подписи: **Подробнее → Выполнить в любом случае**.
-Подробно: [Неподписанный установщик](Unsigned-installer#по-русски).
+Найдите свою проблему и нажмите на неё.
 
-**Антивирус удаляет файл.** Загрузчики модов кладут рядом с игрой `winhttp.dll`, чтобы игра загрузила
-BepInEx, и некоторые антивирусы на это реагируют. Сверьте файл со страницей релиза, добавьте папку игры
-в исключения антивируса и установите мод заново.
+<details>
+<summary><b>🛡 Windows не даёт запустить установщик</b></summary>
 
-**В меню паузы нет «Онлайн игры».**
-- Мод установлен? В папке игры должна быть папка `BepInEx`, а в `BepInEx\LogOutput.log` строка
-  `Cult of the Lamb Multiplayer Mod`.
-- Онлайн-игра открывается только **после пролога**.
-- Steam обновил игру? Мод сделан для версии **1.5.26**.
+Это предупреждение об отсутствии подписи. Нажмите **Подробнее**, затем **Выполнить в любом случае**.
+[Это безопасно?](Unsigned-installer#по-русски)
 
-**Друг не может подключиться.**
-- **Одинаковая версия мода** у обоих.
-- Включён **оверлей Steam** (Steam → Настройки → В игре), приглашения идут через него.
-- Друг принимает приглашение **из главного меню**.
-- VPN и NAT не мешают: связь идёт через серверы Steam, порты открывать не нужно.
+</details>
 
-**В подземелье разные забеги.** **Хост заходит первым**, друг идёт **через ту же дверь в течение
-10 минут**. Выйдите из подземелья и зайдите заново в этом порядке.
+<details>
+<summary><b>🦠 Антивирус удалил или заблокировал файл</b></summary>
 
-**Лагает.** Значок в правом верхнем углу подскажет причину: палочки — пинг, пакеты — потери, кабель —
-нет ответа. Wi-Fi и загрузки в фоне ухудшают связь, сильнее всего помогает кабель.
+Моды для игр на Unity кладут рядом с игрой маленький файл `winhttp.dll`, чтобы игра могла загружать
+моды. Некоторым антивирусам это не нравится. Убедитесь, что скачали мод с
+[официальной страницы релизов](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
+добавьте папку игры в исключения антивируса и установите мод заново.
 
-**Сообщить об ошибке:** [создайте issue](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/issues/new)
-и укажите версию мода, кто видел ошибку (хост или друг), что делали и что случилось. Приложите
-`BepInEx\LogOutput.log` из папки игры **обоих** игроков и, если можно, скриншот.
+</details>
+
+<details>
+<summary><b>❓ В меню паузы нет «Онлайн игры»</b></summary>
+
+- Вы прошли **пролог**? Онлайн-игра открывается после него.
+- Мод установился? Откройте установщик ещё раз: он должен написать «Мод уже установлен».
+- Steam только что обновил игру? Возможно, нужна новая версия мода. Загляните на
+  [страницу релизов](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases).
+
+</details>
+
+<details>
+<summary><b>🚪 Друг не может подключиться</b></summary>
+
+- **Версия мода должна быть одинаковой.** Откройте установщик на обоих компьютерах и, если нужно,
+  нажмите **«Обновить»**.
+- Должен быть включён **оверлей Steam**: Steam → **Настройки → В игре → Включить оверлей Steam**.
+- Друг принимает приглашение, находясь в **главном меню** игры.
+- Открывать порты и выключать VPN не нужно: связь идёт через Steam.
+
+</details>
+
+<details>
+<summary><b>🗡 В подземелье оказались в разных местах</b></summary>
+
+**Хост должен первым войти в дверь подземелья**, а друг — **в ту же дверь** в течение 10 минут.
+Вернитесь в культ и зайдите заново в таком порядке.
+
+</details>
+
+<details>
+<summary><b>🐌 Лагает</b></summary>
+
+Посмотрите на значок в правом верхнем углу ([что он значит](How-to-play#по-русски)). Закройте большие
+загрузки и трансляции и, если можно, подключитесь кабелем вместо Wi-Fi.
+
+</details>
+
+<details>
+<summary><b>↩ Хочу удалить мод</b></summary>
+
+Откройте установщик и нажмите **«Удалить мод»**. Всё вернётся как было.
+
+</details>
+
+**🐞 Сообщить об ошибке.** [Создайте issue](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/issues/new)
+(нужен бесплатный аккаунт GitHub) и напишите:
+1. Версию мода и у кого была проблема: у хоста или у друга.
+2. Что делали и что случилось.
+3. Приложите файл `LogOutput.log` от **обоих** игроков. Он лежит в папке игры, внутри `BepInEx`.
+   (Папка игры: в Steam правый клик по Cult of the Lamb → **Управление → Просмотреть локальные файлы**.)
+4. Скриншот, если есть.

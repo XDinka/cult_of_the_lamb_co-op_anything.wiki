@@ -1,4 +1,8 @@
+<p align="center"><img alt="For the devout" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-devout.png" width="760"></p>
+
 # For developers
+
+*Just want to play? You don't need this page: go to [Installing](Installation).*
 
 The mod is C# on BepInEx 5 and Harmony, based on [COTLMP](https://github.com/GeoB99/COTLMP) by GeoB99,
 Neco-Arc and contributors (MIT), which provides the player puppets, the UDP protocol and the integrated
@@ -16,6 +20,7 @@ dotnet build COTLMP/COTLMP.csproj -c Release "-p:CotlManagedDir=<game dir>\Cult 
 - `packaging/build-package.sh` builds the release zip, `packaging/build-installer.sh` the zip and then
   `CotlCoopInstaller.exe` (`installer/`, .NET Framework 4.7.2). Both read their paths from environment
   variables, see the top of each script.
+- The installer also runs silently: `CotlCoopInstaller.exe --quiet [--dir "<game folder>"] [--auto uninstall]`.
 
 ## Test
 
@@ -34,3 +39,8 @@ the map, the cult, tarot, broken things, bad connections. It names the source fi
 
 Issues and pull requests are welcome. Follow [`CODING_STYLE.md`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/blob/main/CODING_STYLE.md),
 and don't commit game files or assets: the mod ships none.
+
+<p align="center"><img alt="Credits" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-credits.png" width="760"></p>
+
+<p align="center">MIT, see <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/blob/main/LICENSE">LICENSE</a>. Original COTLMP credits: <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/blob/main/CREDITS">CREDITS</a>.<br>
+<sub>Cult of the Lamb is © Massive Monster / Devolver Digital. The pictures are drawn from the game's sprites and font.</sub></p>

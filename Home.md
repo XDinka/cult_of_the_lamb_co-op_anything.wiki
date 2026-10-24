@@ -3,50 +3,78 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe"><img alt="Download the Windows installer" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/download.png" width="700"></a>
+  <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe"><img alt="Download now: Windows installer, free" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/download.png" width="700"></a>
 </p>
 
 <p align="center">
-  <b><a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe">⬇ CotlCoopInstaller.exe</a></b> · <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest">Release notes and zip</a> · <a href="#по-русски">По-русски</a>
+  <b><a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe">⬇ Download CotlCoopInstaller.exe</a></b> &nbsp;·&nbsp; <a href="#по-русски">🇷🇺 По-русски</a>
 </p>
 
 > [!WARNING]
-> **The installer is not code-signed.** Windows SmartScreen will say *"Windows protected your PC"* and
-> show the publisher as *Unknown*. Click **More info → Run anyway**.
+> **Windows will warn you before it starts the installer. That's normal.**
+> The installer has no digital signature (a paid certificate a free fan project doesn't have), so
+> Windows says *"Windows protected your PC"* and *"Unknown publisher"*.
+> Click **More info**, then **Run anyway**.
 >
-> This is expected for a free hobby project: a signing certificate costs money every year. The mod is
-> open source (MIT): every line of it is in [the repository](https://github.com/XDinka/cult_of_the_lamb_co-op_anything),
-> and you can check that your download is the published file, or skip the installer altogether.
-> See **[Unsigned installer](Unsigned-installer)**.
+> The mod is **open source**: anyone can read every line of it in
+> [the repository](https://github.com/XDinka/cult_of_the_lamb_co-op_anything).
+> Want to be sure? See **[Is it safe?](Unsigned-installer)**
 
-**Online co-op for Cult of the Lamb over Steam.** You invite a friend through the Steam overlay and
-they play in your game, as in the game's own co-op: the host is the Lamb, the friend is the Goat. You
-share the cult and the dungeon runs: the same floors and rooms, the same enemies, loot for both, and
-you can revive each other.
+<p align="center"><i>"The Lamb no longer walks alone."</i></p>
 
-> [!NOTE]
-> **Pre-release.** Tested with two copies of the game on one PC, including a simulated bad
-> connection. Play on two real Steam accounts has not been tested yet. Expect bugs and back up your saves.
+**Play Cult of the Lamb together with a friend over the internet.** Your friend joins your game through
+Steam, just like the game's own co-op on one screen: you are the **Lamb**, your friend is the **Goat**.
+You run one cult together and go on crusades side by side.
 
-## Start in 3 steps
+<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
 
-1. **Both players** download [`CotlCoopInstaller.exe`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe), close the game and press **Install**.
-2. **The host** loads a save, presses **Esc → Open Online** and invites the friend in the Steam overlay.
-3. **The friend** accepts the invite from the main menu. No save of their own is needed.
+<p align="center"><img alt="What you need" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-needs.png" width="760"></p>
 
-More: [Installation](Installation) · [How to play](How-to-play)
+- 🎮 **Cult of the Lamb on Steam**, for **both** of you.
+- 💻 A Windows 10 or 11 PC.
+- 📜 **A save** — only the one who invites (the host) needs it. The friend plays on the host's save,
+  and the friend's own saves stay untouched.
 
-## Pages
+<p align="center"><img alt="Begin the ritual" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-play.png" width="760"></p>
+
+<table>
+<tr>
+<td width="60" align="center"><b>1</b></td>
+<td><b>Both of you</b> download <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe"><code>CotlCoopInstaller.exe</code></a>, close the game, open the file and press <b>Install</b>. It finds the game by itself.</td>
+</tr>
+<tr>
+<td width="60" align="center"><img alt="Lamb" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/lamb.png" width="56"><br><b>2</b></td>
+<td><b>The host</b> loads a save, presses <b>Esc → Open Online</b>, then invites the friend: <b>Shift+Tab</b> opens Steam, right-click the friend, <b>Invite to game</b>.</td>
+</tr>
+<tr>
+<td width="60" align="center"><img alt="Goat" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/goat.png" width="56"><br><b>3</b></td>
+<td><b>The friend</b> starts the game and, in the main menu, accepts the invite. The game takes them to the host's cult.</td>
+</tr>
+</table>
+
+🗡 **Going on a crusade?** The **host goes through the dungeon door first**, the friend follows through
+**the same door** right after.
+
+More help: [Installing](Installation) · [Playing together](How-to-play) · [Something's wrong](Troubleshooting)
+
+<p align="center"><img alt="What the flock shares" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-features.png" width="760"></p>
 
 | | |
 |---|---|
-| 📦 [Installation](Installation) | Installer, zip, removing the mod, game version |
-| 🔒 [Unsigned installer](Unsigned-installer) | Why Windows warns you, how to check the file, how to avoid the exe |
-| 🎮 [How to play](How-to-play) | Hosting, joining, dungeons, what is shared |
-| ❓ [Troubleshooting](Troubleshooting) | Can't join, antivirus, the game updated, reporting a bug |
-| 🛠 [For developers](For-developers) | Building, testing, how it works |
+| ⛪ **One cult** | The host's followers, buildings and resources are yours too. What the friend builds or gathers shows up for the host. |
+| 🗡 **One crusade** | The same rooms and the same enemies. Hit an enemy and it's hurt for both of you. |
+| 🎁 **Loot for both** | What one of you picks up, both get. |
+| ❤️ **No one is left behind** | Fall in battle and you are only knocked down: your partner stands next to you for 3 seconds to raise you. |
+| 🃏 **The same fate** | The same tarot cards, the same chests, the same map between floors. |
+| 📶 **Honest connection** | A small icon in the corner tells you when the connection is bad. |
 
----
+> [!NOTE]
+> **This is an early version.** It works in our tests, but bugs are possible. Make a copy of your saves
+> before you play, and [tell us](Troubleshooting#reporting-a-bug) what went wrong.
+
+<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
+
+<p align="center"><img alt="По-русски" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-russian.png" width="760"></p>
 
 ## По-русски
 
@@ -55,27 +83,64 @@ More: [Installation](Installation) · [How to play](How-to-play)
 </p>
 
 > [!WARNING]
-> **У установщика нет цифровой подписи.** Windows SmartScreen покажет «Система Windows защитила ваш
-> компьютер» и «Неизвестный издатель». Нажмите **Подробнее → Выполнить в любом случае**.
+> **Перед запуском Windows покажет предупреждение. Так и должно быть.**
+> У установщика нет цифровой подписи (это платный сертификат, которого у бесплатного фанатского
+> проекта нет), поэтому Windows пишет «Система Windows защитила ваш компьютер» и «Неизвестный издатель».
+> Нажмите **Подробнее**, затем **Выполнить в любом случае**.
 >
-> Для бесплатного любительского проекта это нормально: сертификат для подписи стоит денег каждый год.
-> Мод с открытым исходным кодом (MIT): весь код лежит в [репозитории](https://github.com/XDinka/cult_of_the_lamb_co-op_anything),
-> можно проверить, что скачанный файл совпадает с опубликованным, или поставить мод без установщика.
-> Подробно: **[Неподписанный установщик](Unsigned-installer#по-русски)**.
+> У мода **открытый код**: любой может прочитать каждую строчку в
+> [репозитории](https://github.com/XDinka/cult_of_the_lamb_co-op_anything).
+> Хотите убедиться сами? **[Это безопасно?](Unsigned-installer#по-русски)**
 
-**Онлайн-кооператив для Cult of the Lamb через Steam.** Вы приглашаете друга через оверлей Steam, и он
-играет в вашей игре, как в обычном кооперативе: хост — Ягнёнок, друг — Козёл. Культ и забеги общие:
-одни этажи и комнаты, одни враги, лут обоим, павшего можно поднять.
+<p align="center"><i>«Ягнёнок больше не ходит один.»</i></p>
+
+**Играйте в Cult of the Lamb вместе с другом по интернету.** Друг заходит в вашу игру через Steam, как в
+обычном кооперативе на одном экране: вы — **Ягнёнок**, друг — **Козёл**. Культ у вас один, и в
+походы вы ходите вместе.
+
+**Что нужно:**
+- 🎮 **Cult of the Lamb в Steam** у **обоих**.
+- 💻 Компьютер с Windows 10 или 11.
+- 📜 **Сохранение** нужно только тому, кто приглашает (хосту). Друг играет на сохранении хоста, его
+  собственные сохранения не трогаются.
+
+**Начать ритуал:**
+
+<table>
+<tr>
+<td width="60" align="center"><b>1</b></td>
+<td><b>Оба</b> скачивают <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe"><code>CotlCoopInstaller.exe</code></a>, закрывают игру, открывают файл и жмут <b>«Установить»</b>. Игру он найдёт сам.</td>
+</tr>
+<tr>
+<td width="60" align="center"><img alt="Ягнёнок" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/lamb.png" width="56"><br><b>2</b></td>
+<td><b>Хост</b> загружает сохранение, жмёт <b>Esc → «Онлайн игра»</b> и приглашает друга: <b>Shift+Tab</b> открывает Steam, правый клик по другу, <b>«Пригласить в игру»</b>.</td>
+</tr>
+<tr>
+<td width="60" align="center"><img alt="Козёл" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/goat.png" width="56"><br><b>3</b></td>
+<td><b>Друг</b> запускает игру и в главном меню принимает приглашение. Игра перенесёт его в культ хоста.</td>
+</tr>
+</table>
+
+🗡 **Идёте в поход?** **Хост первым входит в дверь подземелья**, друг сразу за ним **в ту же дверь**.
+
+**Что у вас общее:**
+- ⛪ **Один культ:** последователи, постройки и ресурсы хоста — ваши общие. Что строит или собирает друг, видит и хост.
+- 🗡 **Один поход:** те же комнаты и те же враги. Ударили врага — он ранен у обоих.
+- 🎁 **Добыча обоим:** что подобрал один, получают оба.
+- ❤️ **Своих не бросаем:** павший не умирает, а падает без сил. Постойте рядом 3 секунды, и он встанет.
+- 🃏 **Одна судьба:** одинаковые карты таро, сундуки и карта между этажами.
+- 📶 **Честная связь:** значок в углу экрана подскажет, если связь плохая.
 
 > [!NOTE]
-> **Предрелиз.** Проверено на двух копиях игры на одном ПК, в том числе с плохой связью. На двух
-> настоящих аккаунтах Steam ещё не проверялось. Возможны ошибки, сделайте копию сохранений.
+> **Это ранняя версия.** В наших тестах всё работает, но ошибки возможны. Сделайте копию сохранений и
+> [расскажите нам](Troubleshooting#по-русски), если что-то пошло не так.
 
-**Как начать:**
-1. **Оба игрока** скачивают [`CotlCoopInstaller.exe`](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe), закрывают игру и жмут **«Установить»**.
-2. **Хост** загружает сохранение, жмёт **Esc → «Онлайн игра»** и приглашает друга в оверлее Steam.
-3. **Друг** принимает приглашение из главного меню. Своё сохранение ему не нужно.
+Помощь: [Установка](Installation#по-русски) · [Как играть](How-to-play#по-русски) · [Что-то не так](Troubleshooting#по-русски)
 
-Дальше: [Установка](Installation#по-русски) · [Как играть](How-to-play#по-русски) · [Проблемы](Troubleshooting#по-русски)
+<p align="center"><img alt="Credits" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-credits.png" width="760"></p>
 
-<p align="center"><sub>Fan-made mod, not affiliated with or endorsed by Massive Monster or Devolver Digital. No game files are distributed.</sub></p>
+<p align="center">
+Based on <a href="https://github.com/GeoB99/COTLMP">COTLMP</a> by GeoB99, Neco-Arc and contributors (MIT).<br>
+<sub>Fan-made mod, not affiliated with or endorsed by Massive Monster or Devolver Digital. No game files are distributed.<br>
+Фанатский мод, не связан с Massive Monster и Devolver Digital. Файлы игры не распространяются.</sub>
+</p>
