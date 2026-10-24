@@ -1,3 +1,5 @@
+<p align="right"><b>🇬🇧 English</b> &nbsp;|&nbsp; <a href="Для-разработчиков">🇷🇺 Русский</a></p>
+
 <p align="center"><img alt="For the devout" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-devout.png" width="760"></p>
 
 # For developers

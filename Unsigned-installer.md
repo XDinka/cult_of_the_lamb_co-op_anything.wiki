@@ -1,3 +1,5 @@
+<p align="right"><b>🇬🇧 English</b> &nbsp;|&nbsp; <a href="Это-безопасно">🇷🇺 Русский</a></p>
+
 <p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
 
 # Is it safe?
@@ -55,59 +57,5 @@ what dozens of antivirus programs say about the file.
 Download the `.zip` from the [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
 unpack it and run `install.cmd`. It's a plain text file: open it in Notepad first to see what it does.
 `uninstall.cmd` removes the mod.
-
-</details>
-
-<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
-
-<p align="center"><img alt="По-русски" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-russian.png" width="760"></p>
-
-## По-русски
-
-**Коротко: да, это безопасно.** Windows предупреждает только потому, что у установщика нет цифровой
-подписи, а не потому, что с ним что-то не так.
-
-**Что вы увидите:** синее окно **«Система Windows защитила ваш компьютер»** и **«Неизвестный издатель»**.
-👉 Нажмите **Подробнее**, затем **Выполнить в любом случае**.
-
-**Почему Windows предупреждает.** Цифровая подпись — это как печать, которая говорит, *кто* сделал
-программу. За неё каждый год платят специальной компании. Это бесплатный фанатский проект, поэтому
-печати нет. Windows предупреждает о **любой** новой программе без печати, что бы в ней ни было.
-**Предупреждение не значит, что Windows нашла вирус.** Она просто не знает, кто сделал файл.
-
-**Почему можно доверять:**
-- 📖 **Открытый код.** Весь код мода, включая установщик, открыт, его может прочитать любой:
-  [репозиторий](https://github.com/XDinka/cult_of_the_lamb_co-op_anything).
-- 📁 **Трогает только папку игры.** Кладёт мод в папку игры и сохраняет копию каждого заменённого
-  файла. **«Удалить мод»** возвращает всё как было. Больше на компьютере ничего не меняется.
-- 🏠 **Одно официальное место.** Скачивайте только со [страницы релизов](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
-  Копия, перезалитая на форум или в Discord, может оказаться чем угодно.
-
-<details>
-<summary><b>🔍 Проверить файл самому (2 минуты)</b></summary>
-
-На странице релиза рядом с каждым файлом написан код **sha256** — отпечаток файла. Если отпечаток
-вашего файла совпадает, это ровно тот файл, что опубликован.
-
-1. Нажмите **Пуск**, введите `PowerShell` и откройте его.
-2. Вставьте эту строку и нажмите **Enter**:
-   ```powershell
-   Get-FileHash "$env:USERPROFILE\Downloads\CotlCoopInstaller.exe"
-   ```
-3. Сравните длинный код после `Hash` с sha256 у `CotlCoopInstaller.exe` на
-   [странице релиза](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
-   Совпадает — всё хорошо. Не совпадает — удалите файл и скачайте заново с этой страницы.
-
-Этот код можно также поискать на [VirusTotal](https://www.virustotal.com/gui/home/search): там видно,
-что о файле думают десятки антивирусов.
-
-</details>
-
-<details>
-<summary><b>📦 Не хотите запускать exe?</b></summary>
-
-Скачайте `.zip` со [страницы релиза](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
-распакуйте и запустите `install.cmd`. Это обычный текстовый файл: сначала можно открыть его в Блокноте
-и посмотреть, что он делает. `uninstall.cmd` удаляет мод.
 
 </details>

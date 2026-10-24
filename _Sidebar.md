@@ -1,24 +1,19 @@
 <p align="center"><a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest/download/CotlCoopInstaller.exe"><img alt="Download now" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/download.png" width="260"></a></p>
 
-<p align="center"><sub>⚠ Windows will warn: no signature. <a href="Unsigned-installer">Is it safe?</a></sub></p>
+<p align="center"><b><a href="Home">🇬🇧 English</a> &nbsp;|&nbsp; <a href="Главная">🇷🇺 Русский</a></b></p>
+
+<p align="center"><sub>⚠ No signature, Windows will warn · Без подписи, Windows предупредит</sub></p>
 
 <p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="200"></p>
 
-- 🏠 [Home](Home)
-- 📦 [Installing](Installation)
-- 🔒 [Is it safe?](Unsigned-installer)
-- 🎮 [Playing together](How-to-play)
-- ❓ [Something's wrong?](Troubleshooting)
-- 🛠 [For developers](For-developers)
+<table>
+<tr><th>🇬🇧 English</th><th>🇷🇺 Русский</th></tr>
+<tr><td><a href="Home">🏠 Home</a></td><td><a href="Главная">🏠 Главная</a></td></tr>
+<tr><td><a href="Installation">📦 Installing</a></td><td><a href="Установка">📦 Установка</a></td></tr>
+<tr><td><a href="Unsigned-installer">🔒 Is it safe?</a></td><td><a href="Это-безопасно">🔒 Это безопасно?</a></td></tr>
+<tr><td><a href="How-to-play">🎮 Playing together</a></td><td><a href="Как-играть">🎮 Как играть</a></td></tr>
+<tr><td><a href="Troubleshooting">❓ Something's wrong?</a></td><td><a href="Что-то-не-так">❓ Что-то не так?</a></td></tr>
+<tr><td><a href="For-developers">🛠 For developers</a></td><td><a href="Для-разработчиков">🛠 Разработчикам</a></td></tr>
+</table>
 
-**🇷🇺 По-русски**
-
-- 🏠 [Главная](Home#по-русски)
-- 📦 [Установка](Installation#по-русски)
-- 🔒 [Это безопасно?](Unsigned-installer#по-русски)
-- 🎮 [Как играть](How-to-play#по-русски)
-- ❓ [Что-то не так?](Troubleshooting#по-русски)
-
-<p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="200"></p>
-
-[Repository](https://github.com/XDinka/cult_of_the_lamb_co-op_anything) · [Releases](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases) · [Issues](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/issues)
+<p align="center"><a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything">Repository</a> · <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases">Releases</a> · <a href="https://github.com/XDinka/cult_of_the_lamb_co-op_anything/issues">Issues</a></p>
