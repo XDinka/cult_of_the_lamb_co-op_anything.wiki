@@ -42,11 +42,11 @@ You run one cult together and go on crusades side by side.
 </tr>
 <tr>
 <td width="60" align="center"><img alt="Lamb" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/lamb.png" width="56"><br><b>2</b></td>
-<td><b>The host</b> loads a save, presses <b>Esc → Open Online</b>, then invites the friend: <b>Shift+Tab</b> opens Steam, right-click the friend, <b>Invite to game</b>.</td>
+<td><b>The host</b>, in the main menu: <b>Multiplayer → Create Lobby</b>, picks a save (or an empty slot for a new game together), <b>Invite a Friend</b>, then <b>Play</b> once the friend is in.</td>
 </tr>
 <tr>
 <td width="60" align="center"><img alt="Goat" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/goat.png" width="56"><br><b>3</b></td>
-<td><b>The friend</b> starts the game and, in the main menu, accepts the invite. The game takes them to the host's cult.</td>
+<td><b>The friend</b>, in the main menu: <b>Multiplayer</b>, then the host's name under <b>Friends' lobbies</b> (or accepts the invite). No save of their own needed.</td>
 </tr>
 </table>
 

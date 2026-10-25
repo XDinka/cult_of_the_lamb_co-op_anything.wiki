@@ -8,24 +8,25 @@
 <tr>
 <td width="110" align="center"><img alt="Lamb" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/lamb.png" width="80"><br><b>The host</b><br><sub>plays the Lamb</sub></td>
 <td>
-1. Start the game and load your save.<br>
-2. Press <b>Esc</b> and choose <b>Open Online</b>.<br>
-3. Press <b>Shift+Tab</b> to open Steam, find your friend, and choose <b>Invite to game</b>.
+1. In the main menu choose <b>Multiplayer</b>, then <b>Create Lobby</b>.<br>
+2. Pick a save, or an empty slot for a new game together.<br>
+3. <b>Invite a Friend</b> (or let them find your lobby), and press <b>Play</b> once they are in.<br>
+<sub>Already in your game? <b>Esc → Open Online</b> still works, then invite with <b>Shift+Tab</b>.</sub>
 </td>
 </tr>
 <tr>
 <td width="110" align="center"><img alt="Goat" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/goat.png" width="80"><br><b>The friend</b><br><sub>plays the Goat</sub></td>
 <td>
-1. Start the game and stay in the <b>main menu</b>.<br>
-2. Accept the invite in Steam (or <b>Join game</b> in your friends list).<br>
-3. The game loads the host's world and takes you to their cult.
+1. In the main menu choose <b>Multiplayer</b>.<br>
+2. Pick the host's name under <b>Friends' lobbies</b>, or accept the invite in Steam.<br>
+3. You stand in the lobby as the Goat until the host presses Play. No save of your own needed.
 </td>
 </tr>
 </table>
 
 > [!TIP]
-> **Online play opens after the prologue**, the same as the game's own co-op. Just started a new
-> game? Play through the beginning first.
+> **A new game together?** Pick an empty slot in the lobby. Each of you plays the opening alone until
+> the crown; whoever gets it first waits, then you come back to life together and go to the cult.
 
 <p align="center"><img alt="What the flock shares" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-features.png" width="760"></p>
 

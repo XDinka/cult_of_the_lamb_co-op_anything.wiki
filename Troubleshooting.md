@@ -25,9 +25,9 @@ add the game's folder to your antivirus exceptions, and install again.
 </details>
 
 <details>
-<summary><b>❓ There's no "Open Online" in the pause menu</b></summary>
+<summary><b>❓ There's no "Multiplayer" in the main menu</b></summary>
 
-- Did you finish the **prologue**? Online play opens after it.
+- "Open Online" in the pause menu shows only after the **prologue**; the main menu's **Multiplayer** is always there.
 - Did the install work? Open the installer again: it should say *"The mod is installed"*.
 - Did Steam just update the game? The mod may need a new version. Check the
   [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases).
