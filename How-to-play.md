@@ -44,7 +44,7 @@ Only one of you can talk to a follower at a time. If your partner is already tal
 2. **The friend follows through the same door** right after (within 10 minutes).
 3. You are now on the same crusade: the same rooms, the same enemies, the same chests.
 
-- Each of you can walk around the floor freely.
+- Each of you can walk around the floor freely. On the minimap the Lamb's and the Goat's heads show which room each of you is in.
 - In a room where you both are, the enemies are shared: they attack both of you, and a hit counts for both.
 - What one of you picks up, both get.
 - **Fallen in battle?** You are only knocked down. Your partner stands next to you for **3 seconds** to
@@ -61,6 +61,7 @@ Goat icons show who is on which).
 
 Press **T** to write to your partner, **Enter** sends, **Esc** closes. The last lines stand at the bottom
 left with Steam names and fade after a few seconds. While you type the game doesn't move your lamb.
+Chinese, Japanese and Korean work, and Arabic reads right to left, whatever language your game is in.
 
 <p align="center"><img alt="The chat" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/changelog/0.3.6-chat.png" width="560"></p>
 
