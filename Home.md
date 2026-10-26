@@ -30,8 +30,8 @@ You run one cult together and go on crusades side by side.
 
 - 🎮 **Cult of the Lamb on Steam**, for **both** of you.
 - 💻 A Windows 10 or 11 PC.
-- 📜 **A save** — only the one who invites (the host) needs it. The friend plays on the host's save,
-  and the friend's own saves stay untouched.
+- 📜 **A save is optional.** The host picks one of their saves, or an empty slot to start a new game
+  together. The friend plays on the host's save, and the friend's own saves stay untouched.
 
 <p align="center"><img alt="Begin the ritual" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/title-play.png" width="760"></p>
 
