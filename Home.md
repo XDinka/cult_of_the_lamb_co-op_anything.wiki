@@ -63,8 +63,9 @@ More help: [Installing](Installation) · [Playing together](How-to-play) · [Som
 | 🗡 **One crusade** | The same rooms and the same enemies. Hit an enemy and it's hurt for both of you. |
 | 🎁 **Loot for both** | What one of you picks up, both get. |
 | ❤️ **No one is left behind** | Fall in battle and you are only knocked down: your partner stands next to you for 3 seconds to raise you. |
-| 🃏 **The same fate** | The same tarot cards, the same chests, the same map between floors. |
-| 📶 **Honest connection** | A small icon in the corner tells you when the connection is bad. |
+| 🃏 **The same fate** | The same chests and the same map between floors; each of you draws their own tarot cards. |
+| 📶 **Honest connection** | A small icon in the corner tells you when the connection is bad; if it drops, the friend joins again by itself. |
+| ⌨ **Chat** | Press T to write to your partner. |
 
 > [!NOTE]
 > **This is an early version.** It works in our tests, but bugs are possible. Make a copy of your saves

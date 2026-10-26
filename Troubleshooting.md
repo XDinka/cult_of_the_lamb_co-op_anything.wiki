@@ -35,6 +35,18 @@ add the game's folder to your antivirus exceptions, and install again.
 </details>
 
 <details>
+<summary><b>⚠ The main menu says the mod's hooks don't fit this game version</b></summary>
+
+Steam updated the game after this version of the mod came out, and part of the mod no longer fits the
+game's code. The rest still works, but co-op may misbehave. If a newer mod is out, the window offers it:
+press **Accept** and it updates right there. If not, a fix is on the way: the mod offers it in the main
+menu as soon as it's out. Your partner gets a note about it when you play together.
+
+<p align="center"><img alt="The update offer" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/changelog/0.3.6-patches-update.png" width="560"></p>
+
+</details>
+
+<details>
 <summary><b>🚪 My friend can't join</b></summary>
 
 - You both need **the same mod version**. Open the installer on both PCs and press **Update** if needed.

@@ -57,6 +57,13 @@ When your partner talks to someone, their words show at the bottom of your scree
 choice, the one who talks answers; the other can point at an answer they'd like (the red Lamb and blue
 Goat icons show who is on which).
 
+## ⌨ Chat
+
+Press **T** to write to your partner, **Enter** sends, **Esc** closes. The last lines stand at the bottom
+left with Steam names and fade after a few seconds. While you type the game doesn't move your lamb.
+
+<p align="center"><img alt="The chat" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/changelog/0.3.6-chat.png" width="560"></p>
+
 ## 📶 The connection icon
 
 If the connection gets bad, an icon appears in the top right corner:
@@ -70,7 +77,14 @@ If the connection gets bad, an icon appears in the top right corner:
 
 Wi-Fi and big downloads make it worse. A network cable helps most.
 
+**The connection dropped?** If the host's game says nothing for 30 seconds, the friend's game stops
+behind the loading screen with *"Connecting 1/3"* and joins the host again by itself: you're back in
+the host's room with your hearts and gear. After three tries without luck it goes to the main menu.
+
+<p align="center"><img alt="Connecting again" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/changelog/0.3.6-reconnecting.png" width="560"></p>
+
 ## 🚪 Leaving
 
 When the friend leaves, or the host closes the game, the friend goes back to the main menu. The host
-keeps playing. The host's save isn't kept on the friend's PC.
+keeps playing. The host's save isn't kept on the friend's PC. Come back later to the same host's
+crusade and you're taken to them with what you had.
