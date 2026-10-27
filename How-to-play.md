@@ -50,6 +50,10 @@ Only one of you can talk to a follower at a time. If your partner is already tal
 - **Fallen in battle?** You are only knocked down. Your partner stands next to you for **3 seconds** to
   raise you, or clears the room. It's game over only if both of you fall.
 - **Between floors** you both see the host's map. Whoever picks the way first takes both of you there.
+- **A leader's room and the end of the game** are entered together: the first one in waits by the
+  door, and a scene starting for one pulls the other in. At the game's last altar the question shows
+  on both screens: the friend's pick is a vote, the host's pick decides, and the fight and its ending
+  play for both.
 
 ## 💬 Talking
 
