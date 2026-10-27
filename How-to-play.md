@@ -88,6 +88,8 @@ the host's room with your hearts and gear. After three tries without luck it goe
 
 <p align="center"><img alt="Connecting again" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/changelog/0.3.6-reconnecting.png" width="560"></p>
 
+Changed your mind? The waiting screen has a **cancel button** (Esc works too): you go back to the main menu and can rejoin from there later.
+
 ## 🚪 Leaving
 
 When the friend leaves, or the host closes the game, the friend goes back to the main menu. The host
