@@ -47,19 +47,21 @@ Only one of you can talk to a follower at a time. If your partner is already tal
 - Each of you can walk around the floor freely. On the minimap the Lamb's and the Goat's heads show which room each of you is in.
 - In a room where you both are, the enemies are shared: they attack both of you, and a hit counts for both.
 - What one of you picks up, both get.
-- **Fallen in battle?** You are only knocked down. Your partner stands next to you for **3 seconds** to
-  raise you, or clears the room. It's game over only if both of you fall.
+- **Fallen in battle?** You are only knocked down. Your partner comes up to you and gives you **one of
+  their hearts**, the game's own co-op deal, or clears the room. It's game over only if both of you
+  fall, and then both of you see the same death screen: the same rooms and the same run time.
 - **Between floors** you both see the host's map. Whoever picks the way first takes both of you there.
 - **A leader's room and the end of the game** are entered together: the first one in waits by the
   door, and a scene starting for one pulls the other in. At the game's last altar the question shows
   on both screens: the friend's pick is a vote, the host's pick decides, and the fight and its ending
-  play for both.
+  play for both. So is the fate of The One Who Waits at the very end.
 
 ## 💬 Talking
 
 When your partner talks to someone, their words show at the bottom of your screen. When there's a
 choice, the one who talks answers; the other can point at an answer they'd like (the red Lamb and blue
-Goat icons show who is on which).
+Goat icons show who is on which). If the host's game lags in a shared conversation, the friend's copy
+waits for it with a line saying so, and goes on as soon as it catches up.
 
 ## ⌨ Chat
 

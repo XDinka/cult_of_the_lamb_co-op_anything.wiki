@@ -13,6 +13,15 @@ A blue window: **"Windows protected your PC"** and **"Unknown publisher"**.
 
 👉 Click **More info**, then **Run anyway**.
 
+### Smart App Control blocks it?
+
+On Windows 11 with **Smart App Control** on, a new unsigned program can be blocked outright, with no
+**Run anyway** button: "Smart App Control blocked an app that may be unsafe". It may happen the first
+time a new version's installer starts. Then don't fight it: download the `cotl-coop-anything-….zip`
+from the [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
+unpack it and run `install.cmd` (see *Don't want to run an exe at all?* below). It installs the same
+mod.
+
 ## Why Windows warns
 
 A digital signature is like a stamp that says *who* made a program. To get one, you pay a company

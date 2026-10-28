@@ -62,7 +62,7 @@ More help: [Installing](Installation) · [Playing together](How-to-play) · [Som
 | ⛪ **One cult** | The host's followers, buildings and resources are yours too. What the friend builds or gathers shows up for the host. |
 | 🗡 **One crusade** | The same rooms and the same enemies. Hit an enemy and it's hurt for both of you. |
 | 🎁 **Loot for both** | What one of you picks up, both get. |
-| ❤️ **No one is left behind** | Fall in battle and you are only knocked down: your partner stands next to you for 3 seconds to raise you. |
+| ❤️ **No one is left behind** | Fall in battle and you are only knocked down: your partner gives you one of their hearts at your side to raise you. |
 | 🃏 **The same fate** | The same chests and the same map between floors; each of you draws their own tarot cards. |
 | 📶 **Honest connection** | A small icon in the corner tells you when the connection is bad; if it drops, the friend joins again by itself. |
 | ⌨ **Chat** | Press T to write to your partner. |
