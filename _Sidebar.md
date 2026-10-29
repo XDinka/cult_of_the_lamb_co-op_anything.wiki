@@ -2,7 +2,7 @@
 
 <p align="center"><b><a href="Home">🇬🇧 English</a> &nbsp;|&nbsp; <a href="Главная">🇷🇺 Русский</a></b></p>
 
-<p align="center"><a href="https://discord.gg/52azdsYMD"><img alt="Discord: bugs and ideas · ошибки и идеи" src="https://discord.com/api/guilds/1564388115269812376/widget.png?style=banner2" width="260"></a></p>
+<p align="center"><a href="https://discord.gg/h8ZJNyWUP9"><img alt="Discord: bugs and ideas · ошибки и идеи" src="https://discord.com/api/guilds/1564388115269812376/widget.png?style=banner2" width="260"></a></p>
 
 <p align="center"><sub>⚠ No signature, Windows will warn · Без подписи, Windows предупредит</sub></p>
 
