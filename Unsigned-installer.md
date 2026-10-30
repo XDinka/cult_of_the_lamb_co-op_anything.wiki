@@ -17,10 +17,11 @@ A blue window: **"Windows protected your PC"** and **"Unknown publisher"**.
 
 On Windows 11 with **Smart App Control** on, a new unsigned program can be blocked outright, with no
 **Run anyway** button: "Smart App Control blocked an app that may be unsafe". It may happen the first
-time a new version's installer starts. Then don't fight it: download the `cotl-coop-anything-….zip`
-from the [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
-unpack it and run `install.cmd` (see *Don't want to run an exe at all?* below). It installs the same
-mod.
+time a new version's installer starts. Then don't fight it. If you already have the mod, take the update
+in the game's main menu. For a new install, or when that update needs the installer too: download the
+`cotl-coop-anything-….zip` from the [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
+unpack it and run `uninstall.cmd` (if the mod is already there, never `install.cmd` over it), then
+`install.cmd` (see *Don't want to run an exe at all?* below). It installs the same mod.
 
 ## Why Windows warns
 
@@ -34,8 +35,11 @@ new program without a stamp, whatever is inside.
 
 - 📖 **Open source.** All of the mod's code, the installer's too, is public. Anyone can read it:
   [the repository](https://github.com/XDinka/cult_of_the_lamb_co-op_anything).
-- 📁 **It only touches the game folder.** It puts the mod into the game's folder and keeps a copy of
-  every file it replaces. **Remove mod** puts everything back. Nothing else on your PC changes.
+- 📁 **The installer only changes the game folder** (it downloads newer versions of itself into a
+  temporary folder). It puts the mod into the game's folder and keeps a copy of every file it replaces;
+  **Remove mod** puts them back. The mod itself also writes next to the game's saves: copies of the
+  host's save (`cotlmp-backups`) and the friends' characters (`coop_players_N.dat`). Those stay after
+  Remove mod, and so do your saves as they are.
 - 🏠 **One official place.** Download it only from the
   [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest).
   A copy someone re-uploaded to a forum or Discord could be anything.
@@ -64,7 +68,19 @@ what dozens of antivirus programs say about the file.
 <summary><b>📦 Don't want to run an exe at all?</b></summary>
 
 Download the `.zip` from the [releases page](https://github.com/XDinka/cult_of_the_lamb_co-op_anything/releases/latest),
-unpack it and run `install.cmd`. It's a plain text file: open it in Notepad first to see what it does.
+unpack it, and if you already have the mod, run this zip's `uninstall.cmd` first; then run `install.cmd`.
+It's a plain text file: open it in Notepad first to see what it does.
 `uninstall.cmd` removes the mod.
+
+
+**Don't run `install.cmd` over an installed mod.** It keeps the old mod aside as if it were the game's
+own files, and removing the mod later puts that old version back, where neither **Remove mod** nor
+`uninstall.cmd` can see it any more (0.9.3 or older then takes what the DLCs give out of saves
+again). To update with the zip, run its `uninstall.cmd` first, then
+`install.cmd`. Updating in the game's main menu needs no zip; only a version that needs a new BepInEx or
+COTL API downloads and starts the installer exe, so without any exe the zip is the only way.
+
+**Removed the mod, but `BepInEx\plugins\COTLMP` is still in the game's folder?** Then an old version still
+runs. Delete that folder: it removes only this mod, not other BepInEx mods.
 
 </details>

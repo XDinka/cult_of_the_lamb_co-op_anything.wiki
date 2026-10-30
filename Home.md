@@ -69,7 +69,9 @@ More help: [Installing](Installation) · [Playing together](How-to-play) · [Som
 
 > [!NOTE]
 > **This is an early version.** It works in our tests, but bugs are possible. Make a copy of your saves
-> before you play, and [tell us](Troubleshooting#reporting-a-bug) what went wrong.
+> before you play: close the game, press **Win+R**, paste
+> `%USERPROFILE%\AppData\LocalLow\Massive Monster\Cult Of The Lamb`, press **Enter** and copy the
+> `saves` folder somewhere safe. And [tell us](Troubleshooting#-reporting-a-bug) what went wrong.
 
 <p align="center"><img alt="" src="https://raw.githubusercontent.com/XDinka/cult_of_the_lamb_co-op_anything/main/Media/readme/divider.png" width="380"></p>
 
